@@ -1,0 +1,42 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+    
+}
+.header{
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c8c8c8;
+    border-radius: 8px;
+    position: sticky;
+    top: 0;
+    /* background: url("https://static.vecteezy.com/system/resources/thumbnails/022/175/541/small_2x/cinema-with-seat-and-spotlight-theater-hall-with-interior-auditorium-for-movie-theatre-empty-stage-for-film-red-chair-with-scene-for-presentation-background-for-advertising-vector.jpg"); */
+    /* height: 50vh; */
+}
+.logo > img{
+    height: 3em;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 50%;
+}
+
+.menus>  a{
+    text-decoration: none;
+    margin-left: 0.8em;
+    color:rgb(0, 0, 0);
+    font-weight: bold;
+    
+}
+.right{
+    padding: 1em;
+}
+.right>button{
+    margin-left: 0.8em;
+    background-color: rgb(211, 52, 52);
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 8px;
+    border: rgb(187, 187, 187);
+}
